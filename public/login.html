@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Log in — TATHYA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="wrap nav">
+      <a href="index.html" class="brand" aria-label="TATHYA home">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>
+        <span class="brand-name">TATHYA</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+      <nav class="nav-right" id="navRight">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="analyze.html">Analyze</a>
+        <a href="login.html" class="btn-pill auth-link">Log In</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth">
+    <div class="auth-card">
+      <span class="tag mono" id="modeTag">Welcome back</span>
+      <h1 id="title">Log in</h1>
+      <p class="sub" id="sub">Sign in to see your past checks.</p>
+
+      <form id="form" novalidate>
+        <label class="field hidden" id="nameField"><span>Full name</span>
+          <input class="input" id="name" type="text" autocomplete="name" />
+        </label>
+        <label class="field"><span>Email</span>
+          <input class="input" id="email" type="email" autocomplete="email" required />
+        </label>
+        <label class="field"><span>Password</span>
+          <input class="input" id="password" type="password" autocomplete="current-password" minlength="8" required />
+        </label>
+        <div class="row" id="rememberRow">
+          <label><input type="checkbox" id="remember" /> Remember me</label>
+        </div>
+        <button class="btn btn-dark" type="submit" id="submitBtn">Log in</button>
+        <p class="msg" id="msg" role="status"></p>
+      </form>
+
+      <p class="switch"><span id="switchText">New to TATHYA?</span> <button type="button" id="switchBtn">Create an account</button></p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div>
+        <a href="index.html" class="brand">
+          <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>
+          <span class="brand-name">TATHYA</span>
+        </a>
+        <p>Check the story before you share it.</p>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="analyze.html">Analyze</a>
+        <a href="login.html" class="auth-link">Log in</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/login.js"></script>
+  </body>
+</html>

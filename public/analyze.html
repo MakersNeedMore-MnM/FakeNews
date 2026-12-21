@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Analyze — TATHYA</title>
+  <meta name="description" content="Upload a news story and get a verdict." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="wrap nav">
+      <a href="index.html" class="brand" aria-label="TATHYA home">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>
+        <span class="brand-name">TATHYA</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+      <nav class="nav-right" id="navRight">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="analyze.html" class="active">Analyze</a>
+        <a href="login.html" class="btn-pill auth-link">Log In</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap page-head">
+      <span class="tag mono">Analyze</span>
+      <h1>Check a story in <em>seconds</em>.</h1>
+      <p class="lead">Upload a file, paste the text, or add a link. No sign-up needed.</p>
+    </div>
+
+    <div class="wrap" style="padding-bottom:110px">
+      <div class="tabs" role="tablist">
+        <button class="tab" role="tab" aria-selected="true" data-tab="file">Upload file</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="text">Paste text</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="link">Link</button>
+      </div>
+
+      <div class="panel-box">
+        <!-- File -->
+        <div id="panel-file">
+          <label class="drop" id="drop">
+            <svg viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+            <strong>Drop a file here, or click to browse</strong>
+            <span>JPEG, PNG, PDF or DOCX · up to 10 MB</span>
+            <input type="file" id="fileInput" accept=".jpg,.jpeg,.png,.pdf,.docx" />
+          </label>
+          <div class="file-chip" id="chip"><span id="chipName"></span><button type="button" id="chipRemove">Remove</button></div>
+        </div>
+
+        <!-- Text -->
+        <div id="panel-text" class="hidden">
+          <label class="field"><span>Paste the news text</span>
+            <textarea class="input" id="textInput" placeholder="Paste the headline and the story here…"></textarea>
+          </label>
+        </div>
+
+        <!-- Link -->
+        <div id="panel-link" class="hidden">
+          <label class="field"><span>Link to the story</span>
+            <input class="input" id="linkInput" type="url" placeholder="https://example.com/news/story" />
+          </label>
+        </div>
+
+        <div class="panel-actions">
+          <span class="note" id="hint">Add a file to begin.</span>
+          <button class="btn btn-dark" id="checkBtn" disabled>Check this story
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <p class="err" id="err" role="alert"></p>
+      <div class="working" id="working">Checking every claim…</div>
+
+      <!-- Result -->
+      <div class="result hidden" id="result" aria-live="polite">
+        <div class="result-head mono"><span>Result</span><span id="resSource"></span></div>
+        <div class="result-body">
+          <span class="stamp" id="resStamp">REAL</span>
+          <div class="mono">Credibility <strong id="resScore">0</strong> / 100</div>
+          <div class="meter"><span id="resMeter"></span></div>
+          <p class="note" id="resNote" style="margin:-12px 0 26px"></p>
+          <h3>Why we say this</h3>
+          <ul id="resReasons"></ul>
+          <button class="btn btn-line" id="againBtn" type="button">Check another story</button>
+        </div>
+      </div>
+
+      <div class="history hidden" id="history">
+        <div class="rule"><p class="eyebrow mono">Your recent checks</p></div>
+        <ul id="historyList"></ul>
+      </div>
+      <p class="note hidden" id="loginNudge" style="margin-top:48px"><a href="login.html" style="text-decoration:underline">Log in</a> to keep a history of your checks.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div>
+        <a href="index.html" class="brand">
+          <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>
+          <span class="brand-name">TATHYA</span>
+        </a>
+        <p>Check the story before you share it.</p>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="analyze.html">Analyze</a>
+        <a href="login.html" class="auth-link">Log in</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/analyze.js"></script>
+  </body>
+</html>
