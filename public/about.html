@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" href="img/logo-full.jpg" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
@@ -15,8 +16,7 @@
   <header>
     <div class="wrap nav">
       <a href="index.html" class="brand" aria-label="TATHYA home">
-        <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>
-        <span class="brand-name">TATHYA</span>
+        <img class="brand-logo" src="img/logo-word.jpg" alt="TATHYA" />
       </a>
       <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
       <nav class="nav-right" id="navRight">
@@ -29,10 +29,13 @@
   </header>
 
   <main>
-    <div class="wrap page-head">
+    <div class="wrap page-head about-head">
+      <div>
       <span class="tag mono">About TATHYA</span>
       <h1>Built to slow down a <em>forward</em>.</h1>
       <p class="lead">False stories travel fast because sharing is easy and checking is hard. TATHYA makes checking just as easy.</p>
+      </div>
+      <img class="logo-hero" src="img/logo-full.jpg" alt="TATHYA logo: a hand holding a magnifying glass over a newspaper" />
     </div>
 
     <section class="alt">
@@ -56,7 +59,106 @@
       </div>
     </section>
 
-    <section>
+    
+
+    <section id="contributions">
+      <div class="wrap">
+        <h2 class="small-head">Contributions</h2>
+        <ul class="contrib">
+          <li>
+            <p>Created the basic frontend of the website.</p>
+            <span>Yuvraj Buddha</span>
+          </li>
+          <li>
+            <p>Edited the About page and the Analyze page.</p>
+            <span>Yash Gupta</span>
+          </li>
+          <li>
+            <p>Describe what this member did.</p>
+            <span>Mem 3</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="team">
+      <div class="wrap">
+        <h2 class="small-head">MnM Developers</h2>
+        <!-- Members are repeated so the loop has no gap. Use Find and Replace to rename every copy. -->
+        <div class="loop">
+          <div class="loop-track">
+          <ul class="loop-group devs">
+            <li class="dev">
+              <img src="img/team/mem3.jpg" alt="Mem 1" />
+              <h3>Yash Gupta</h3>
+              <p class="mono">Frontend Developer</p>
+            </li>
+            <li class="dev">
+              <img src="img/team/mem2.jpg" alt="Mem 2" />
+              <h3>Yuvraj Buddha</h3>
+              <p class="mono">Frontend Developer</p>
+            </li>
+            <li class="dev">
+              <img src="img/team/mem1.jpg" alt="Mem 3" />
+              <h3>Shivang Saxena</h3>
+              <p class="mono">AL/ML</p>
+            </li>
+            <li class="dev">
+              <img src="img/team/mem1.jpg" alt="Mem 1" />
+              <h3>Mem 1</h3>
+              <p class="mono">Role 1</p>
+            </li>
+            <li class="dev">
+              <img src="img/team/mem2.jpg" alt="Mem 2" />
+              <h3>Mem 2</h3>
+              <p class="mono">Role 2</p>
+            </li>
+            <li class="dev">
+              <img src="img/team/mem3.jpg" alt="Mem 3" />
+              <h3>Mem 3</h3>
+              <p class="mono">Role 3</p>
+            </li>
+          </ul>
+          <ul class="loop-group devs" aria-hidden="true">
+            <li class="dev">
+              <img src="img/team/mem1.jpg" alt="Mem 1" />
+              <h3>Mem 1</h3>
+              <p class="mono">Role 1</p>
+            </li>
+            <li class="dev">
+              <img src="img/team/mem2.jpg" alt="Mem 2" />
+              <h3>Mem 2</h3>
+              <p class="mono">Role 2</p>
+            </li>
+            <li class="dev">
+              <img src="img/team/mem3.jpg" alt="Mem 3" />
+              <h3>Mem 3</h3>
+              <p class="mono">Role 3</p>
+            </li>
+            <li class="dev">
+              <img src="img/team/mem1.jpg" alt="Mem 1" />
+              <h3>Mem 1</h3>
+              <p class="mono">Role 1</p>
+            </li>
+            <li class="dev">
+              <img src="img/team/mem2.jpg" alt="Mem 2" />
+              <h3>Mem 2</h3>
+              <p class="mono">Role 2</p>
+            </li>
+            <li class="dev">
+              <img src="img/team/mem3.jpg" alt="Mem 3" />
+              <h3>Mem 3</h3>
+              <p class="mono">Role 3</p>
+            </li>
+          </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+  </main>
+<section>
       <div class="wrap">
         <div class="rule">
           <p class="eyebrow mono">Questions</p>
@@ -65,7 +167,7 @@
         <div class="faq">
           <details>
             <summary>What can I upload?</summary>
-            <p>Screenshots and photos (JPEG, PNG), PDFs, Word files (DOC, DOCX), pasted text and links.</p>
+            <p>Screenshots and photos (JPEG, PNG), PDFs, Word files (DOCX), pasted text and links.</p>
           </details>
           <details>
             <summary>Do I need an account?</summary>
@@ -82,36 +184,5 @@
         </div>
       </div>
     </section>
-
-    <div class="wrap cta-wrap">
-      <div class="cta">
-        <h2>Got a story that sounds off?</h2>
-        <p>Check it before you forward it. It takes less than a minute.</p>
-        <a href="analyze.html" class="btn">Check a story now
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-      </div>
-    </div>
-  </main>
-
-  <footer>
-    <div class="wrap foot">
-      <div>
-        <a href="index.html" class="brand">
-          <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>
-          <span class="brand-name">TATHYA</span>
-        </a>
-        <p>Check the story before you share it.</p>
-      </div>
-      <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="analyze.html">Analyze</a>
-        <a href="login.html" class="auth-link">Log in</a>
-      </nav>
-    </div>
-  </footer>
-
-  <script src="js/main.js"></script>
-</body>
+  
 </html>

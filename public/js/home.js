@@ -19,9 +19,11 @@
   var stamp = document.getElementById("demoStamp");
   var score = document.getElementById("demoScore");
   var lines = document.querySelectorAll(".lines span");
-  var SCAN_MS = 1300;   // how long the scan bar takes
-  var SHOW_MS = 1900;   // how long the verdict stays up
+  var SCAN_MS = 1200;   // how long the scan bar takes
+  var SHOW_MS = 1300;   // how long the verdict stays up
   var i = 0;
+  var checking = document.querySelector(".demo-status .checking");
+  var steps = ["Step 1 of 3: Reading the file…", "Step 2 of 3: Checking every claim…", "Step 3 of 3: Writing the verdict…"];
 
   function randomiseLines() {
     lines.forEach(function (s, idx) {
@@ -33,6 +35,9 @@
     var ex = examples[i % examples.length];
     i++;
     demo.classList.remove("done");
+    checking.textContent = steps[0];
+    setTimeout(function () { checking.textContent = steps[1]; }, SCAN_MS / 3);
+    setTimeout(function () { checking.textContent = steps[2]; }, (SCAN_MS * 2) / 3);
     title.textContent = ex.title;
     file.textContent = ex.file;
     stamp.textContent = ex.verdict;
